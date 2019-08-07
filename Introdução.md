@@ -7,4 +7,4 @@
 
 ![](https://http2.mlstatic.com/D_NP_799846-MLB26530164629_122017-Q.jpg)
 
-   Aqui estarão desde o basico da programação em micropython até projetos mais elaborados,envolovendo MQQT por exemplo.
+   Aqui estarão desde o basico da programação em micropython até projetos mais elaborados,como o envolovimento do MQQT por exemplo.

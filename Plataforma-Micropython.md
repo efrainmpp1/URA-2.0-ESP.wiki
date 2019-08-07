@@ -1,1 +1,0 @@
-   Antes de tudo deve-se ter instalado o Python em seu computador,caso você não tenha ele,você pode baixar e instalar por [aqui](https://dicasdepython.com.br/como-instalar-o-python-no-windows-10/) caso seu Sistema Operacional for Windows(Seguir todas as dicas e instalar o path)caso seu Sistema Operacional for Linux 

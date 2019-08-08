@@ -1,1 +1,0 @@
-# *  Jornada para o aprendizado de Programação de Microcontroladores ESP em Micropython.

@@ -8,7 +8,7 @@
    Obs:É recomendado o uso de um resistor para precaver uma possivel queima do led.
 
 ## Códigos
-```micropython
+```python
 from machine import Pin
 led = Pin(0, Pin.OUT) #Definindo o pino 0 como saida 
 led.on() # Coloco o pino do led como modo HIGH ou seja eu ligo ele

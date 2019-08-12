@@ -17,4 +17,7 @@ while True :  #Esse laco serve para que sempre ele fique fazendo essa verificaç
   else :    # Caso esteja em High (nao estiver precionado) entao o led vai ficar off
     led.off()
 ```
-Você pode editar o código e tentar ligar o led 
+Você pode editar o código e tentar ligar o led de diversas maneiras para enetender melhor o funcionamento.
+
+## Referencias 
+Programando MicroPython no ESP8266 , [https://mjrobot.org/2018/06/06/programando-micropython-no-esp8266/](https://mjrobot.org/2018/06/06/programando-micropython-no-esp8266/)

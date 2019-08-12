@@ -8,10 +8,12 @@ Até agora configuramos os nossos pinos para sair dados,HIGH ou LOW. O próximo 
 ## Código 
 ```python
 from machine import Pin
+
 led = Pin(0, Pin.OUT) #Definimos o GPIO 0 como saida 
 butao = Pin(13, Pin.IN, Pin.PULL_UP) #Definimos o GPIO 13 como entrada de dados com a ferramenta de PULL_UP
-if (butao.value() == 0): # Se o botao tiver apertado ou seja LOW,o led vai acender
-  led.on()
-else :    # Caso esteja em High (nao estiver precionado) entao o led vai ficar off
-  led.off()
+while True :
+  if (butao.value() == 0): # Se o botao tiver apertado ou seja LOW,o led vai acender
+    led.on()
+  else :    # Caso esteja em High (nao estiver precionado) entao o led vai ficar off
+    led.off()
 ```

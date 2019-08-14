@@ -17,7 +17,7 @@ led.on() # Coloco o pino do led como modo HIGH ou seja eu ligo ele
 ```python
 from machine import Pin # Da bliblioteca machine pegamos a classe dos Pin para setar o led
 import time 
-led = Pin(0, Pin.OUT) # Definindo o pino 12 como saida 
+led = Pin(0, Pin.OUT) # Definindo o pino 0 como saida 
 while True:
   #Utilizo esse while para sempre ficar rodando o programa
   led.on() # Coloco o pino do led como modo HIGH ou seja eu ligo ele

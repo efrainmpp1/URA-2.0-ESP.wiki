@@ -19,7 +19,7 @@
 
    Caso seu Sistema Operacional seja Linux(16.04 ou anterior) você pode ver como se baixa e instala por [aqui](https://randomnerdtutorials.com/install-upycraft-ide-linux-ubuntu-instructions/)(lembre-se de instalar o pip)
 
-##Gravando o Firmware do MicroPython na nodeMCU
+## Gravando o Firmware do MicroPython na nodeMCU
   Para rodar a linguagem no esp você necessita instalar esse interpretador na placa. Então siga esses passos do link para [fazer o flash do ESP](https://www.embarcados.com.br/micropython-no-esp8266/)
 
    Após tudo ser feito o ESP já esta pronto para rodar os nossos programas do URA 2.0.Tenha um bom proveito.

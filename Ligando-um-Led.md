@@ -26,3 +26,23 @@ while True:
   led.on() # Desligo o led  
   time.sleep(1) # Fica 1 segundo desligado
 ```
+Existem diversas formas de fazer a mesma tarefa.Um exemplo é o uso de uma função que inverte o estado do led a cada segundo
+```python
+import machine
+import time
+
+pin = machine.Pin(0, machine.Pin.OUT) #Definicao do pino como saida 
+#Exemplo de ligar e desligar o led
+pin.on()    #Desliga o led
+pin.off()   #Liga o led
+pin.value(0)
+#Criar谩 uma fun莽茫o para alternar o pino
+#Essa funcao ira negar o valor que estiver no pino. Ex, se o pio tiver 0 (desligado) a funcao ira
+#nega-lo, fazendo ele ficar com o valor de 1 ( ligado)
+def toggle(p): 
+    p.value(not p.value())  #Negacao do valor do pino
+#Blink
+while True:
+    toggle(pin) #Chamada da funcao
+    time.sleep_ms(500) #Tempo de espera
+```

@@ -18,11 +18,11 @@ led.value(0) # Coloco o pino em estado ligado
 from machine import Pin # Da bliblioteca machine pegamos a classe dos Pin para setar o led
 from time import sleep
 led = Pin(0, Pin.OUT) # Definindo o pino 0 como saida 
-led.value(0) # Aqui acendemos o led
+led.on() # Aqui acendemos o led
 while True:
   #Utilizo esse while para sempre ficar rodando o programa
-  led.value(1) # Desligo o Pino
+  led.off() # Acendo o led
   time.sleep(1) # Fica por 1 segundo aceso
-  led.value(0) # Desligo o led - modo 
+  led.on() # Desligo o led  
   time.sleep(1) # Fica 1 segundo desligado
 ```

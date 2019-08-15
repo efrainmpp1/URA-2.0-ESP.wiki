@@ -11,7 +11,7 @@
 ```python
 from machine import Pin
 led = Pin(2, Pin.OUT) #Definindo o pino 0 como saida 
-led.value(0) # Coloco o pino em estado ligado
+led.off() # Coloco o pino em estado ligado
 ```
    Se eu quero que ele fique piscando então vamos adicionar a biblioteca time para determinar um tempo para que fique ligado e um tempo para que fique desligado.
 ```python

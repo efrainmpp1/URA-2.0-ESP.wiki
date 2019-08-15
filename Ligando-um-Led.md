@@ -26,7 +26,7 @@ while True:
   led.on() # Desligo o led  
   time.sleep(1) # Fica 1 segundo desligado
 ```
-Existem diversas formas de fazer a mesma tarefa.Um exemplo é o uso de uma função que inverte o estado do led a cada segundo
+Existem diversas formas de fazer a mesma tarefa. Um exemplo é o uso de uma função que inverte o estado do led.
 ```python
 import machine
 import time

@@ -17,7 +17,7 @@ A montagem é a mesma do exercicio passado ja que a GPIO 0 permite o PWM.
 import machine
 
 led = machine.Pin(0) #Definindo o pino que ir谩 ser utilizado 
-ledPWM = machine.PWM(p12) #Define o pino 0 como PWM
+ledPWM = machine.PWM(led) #Define o pino 0 como PWM
 ledPWM.freq(1)   # Aqui colocamos a frequencia entre 0 e 78.125 KHz
 ledPWM.duty(510)  # Aqui botamos a quão da modulagem do sinal que queremos entre 0 a 1024
 #no nosso programa temos uma de 512(50%)

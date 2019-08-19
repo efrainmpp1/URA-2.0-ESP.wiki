@@ -10,8 +10,8 @@
 ## Códigos
 ```python
 from machine import Pin
-led = Pin(2, Pin.OUT) #Definindo o pino 0 como saida 
-led.off() # Coloco o pino em estado ligado
+led = Pin(0, Pin.OUT) #Definindo o pino 0 como saida  
+led.on() # Coloco o pino em estado ligado
 ```
    Se eu quero que ele fique piscando então vamos adicionar a biblioteca time para determinar um tempo para que fique ligado e um tempo para que fique desligado.
 ```python
@@ -21,10 +21,10 @@ led = Pin(0, Pin.OUT) # Definindo o pino 0 como saida
 led.on() # Aqui acendemos o led
 while True:
   #Utilizo esse while para sempre ficar rodando o programa
-  led.off() # Acendo o led
-  time.sleep(1) # Fica por 1 segundo aceso
-  led.on() # Desligo o led  
-  time.sleep(1) # Fica 1 segundo desligado
+  led.off() # Apago o led
+  time.sleep(1) # Fica por 1 segundo apagado
+  led.on() # ligo o led  
+  time.sleep(1) # Fica 1 segundo ligado
 ```
 Existem diversas formas de fazer a mesma tarefa. Um exemplo é o uso de uma função que inverte o estado do led.
 ```python
@@ -33,8 +33,8 @@ import time
 
 pin = machine.Pin(0, machine.Pin.OUT) #Definicao do pino como saida 
 #Exemplo de ligar e desligar o led
-pin.on()    #Desliga o led
-pin.off()   #Liga o led
+pin.on()    # Liga o led
+pin.off()   # Apaga o Led
 pin.value(0)
 #Criar谩 uma fun莽茫o para alternar o pino
 #Essa funcao ira negar o valor que estiver no pino. Ex, se o pio tiver 0 (desligado) a funcao ira

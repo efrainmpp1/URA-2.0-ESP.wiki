@@ -1,6 +1,9 @@
 ## Introdução
 Nessa tarefa vamos testar um sensor de luz para avaliar se temos preto ou branco.Futuramente usaremos essa lógica usada aqui para fazer parte do projeto robo seguidor de linha que direcionará o seu robo a seguir a cor preta.Por enquanto vamos apenas testar se temos preto ou branco.
 
+![](http://www.smartarduino.com/upfiles/card/resize_1440399485.jpg)
+
+
 ## Montagem 
 * Ainda falta montar a imagem da montgem
 ## Código

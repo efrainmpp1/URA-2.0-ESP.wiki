@@ -21,7 +21,8 @@ vermelho = Pin(13 , Pin.OUT)
 verde.on() #Iremos iniciar a acao com o verde aceso e os outros apagados
 amarelo.off()
 vermelho.off()
-while True :
+while True :+1: 
+  verde.on()
   sleep(5)
   verde.off()
   amarelo.on()

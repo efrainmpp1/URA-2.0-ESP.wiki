@@ -7,6 +7,10 @@ Figura 1
 
 # Conversão de sinais 
    Em algum momento você precisará mexer com grandezas do tipo analógico e como o ESP só trabalha com dados digitais há uma necessidade de converter esses dados.Para converter os valores se utiliza uma função que calcula o valor analógico igualando com a quantidade de bits para conseguir recria-lo.
+
+![](http://s2.glbimg.com/vGECblSHjqOLSFcMW4QmgZbOWAg=/695x0/s.glbimg.com/po/tt2/f/original/2014/11/18/sinal021.jpg)
+
+
 # Funções para nos ajudar nesse processo
 ###  pino = ADC(pinoanalógico) 
 ###  pino.read() --> Faz a leitura do valor analogico que esta presente

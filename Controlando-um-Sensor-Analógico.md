@@ -13,4 +13,4 @@ sensor = ADC(0) #Setamos o sensor na entrada anologica A0
 print(sensor.read()) # Mandamos printar o valor que o sensor esta no momento
 ```
 ## Aplicação
-Essa transformada de sinal digital em analógico e vice versa acontece no dia a dia.Por exemplo quando você fala pelo telefone com uma pessoa você envia sinais do tipo analógico (sua vóz) mas para ser transmitido pela rede,ele tem que ser convertido para o tipo digital,e quando a pessoa vai escutar o audio,ele tem que ser passado de digital para analógico.Aplicações dessas começam com exemplos simples assim. 
+Essa transformada de sinal digital em analógico e vice versa acontece no dia a dia. Por exemplo quando você fala pelo telefone com uma pessoa você envia sinais do tipo analógico (sua vóz) mas para ser transmitido pela rede,ele tem que ser convertido para o tipo digital,e quando a pessoa vai escutar o audio,ele tem que ser passado de digital para analógico. Aplicações dessas começam com exemplos simples assim. 

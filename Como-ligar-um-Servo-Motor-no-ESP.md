@@ -13,7 +13,7 @@ Uma das formas de se programar para ver a movimentação do servo motor é a de 
 ```python
 import machine
 from time import sleep
-servo = machine.PWM(machine.Pin(12), freq=50) # Necessita-se de uma frequencia de 50 Hz
+servo = machine.PWM(machine.Pin(14), freq=50) # Necessita-se de uma frequencia de 50 Hz
 sleep(1)
 ## No servo.duty() o parametro dessa função sera o posicionamento do motor que varia entre 40 e 115 sendo 77 o valor central.
 servo.duty(40)

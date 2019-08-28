@@ -6,7 +6,7 @@ qualquer até nosso sensor.É constantemente utilizado no cotidiano,como por exe
 ![](http://images.tcdn.com.br/img/img_prod/450253/8_sensor_ultrassonico_parking_system_2_polegadas_de_lcd_alerta_de_audio_0_3_a_2_5m_deteccao_da_dista_268_2_20160310191958.jpg)
 
 ## Montagem
-O ESP em sua normalidade alimenta seus sensores com 3.3 V e trabalha com essa voltagem.O sensor ultrassom que vamos utilizar é o HC-SR04 que funciona apenas com uma alimentação de 5V. Percebemos que temos um problema.Como vamos fazer o sinal de 3.3 V alimentar nosso sensor ? Para resolver esse problema utilizaremos o que chamamos de PONTE H que fara essa conversão à nós.
+O ESP em sua normalidade alimenta seus sensores com 3.3 V e trabalha com essa voltagem.O sensor ultrassom que vamos utilizar é o HC-SR04 que funciona apenas com uma alimentação de 5V. Percebemos que temos um problema.Como vamos fazer o sinal de 3.3 V alimentar nosso sensor ? Para resolver esse problema utilizaremos o que chamamos de PONTE H que fará essa conversão para nós.
 
 ![](http://blog.baudaeletronica.com.br/wp-content/uploads/2017/09/conversor_de_n_vel_l_gico_2.jpg) 
 

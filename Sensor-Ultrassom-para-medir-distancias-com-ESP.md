@@ -20,7 +20,7 @@ O ESP em sua normalidade alimenta seus sensores com 3.3 V e trabalha com essa vo
 
 
 ## Código
-Inicialmente o Python não apresenta a biblioteca Ultrassom para conseguirmos fazermos o programa que calcule a distancia com esse sensor.Então teremos que inplementar a biblioteca manualmente antes de rodarmos o programa main.Rode esse programa antes de tudo(Não precisa obrigatóriamente entender tudo que esta na biblioteca).
+Inicialmente o Python não apresenta a biblioteca Ultrassom para conseguirmos fazermos o programa que calcule a distancia com esse sensor.Então teremos que implementar essa biblioteca manualmente antes de rodarmos o programa main.Rode esse programa antes de tudo(Não precisa obrigatoriamente entender tudo que está na biblioteca Ultrassom).
 
 ```python 
 import machine, time
@@ -102,7 +102,7 @@ class HCSR04:
         return cms
 ```
 
-Após isso,podemos implementar nosso programa main
+Após isso,podemos implementar nosso programa main:
 
 ```python
 from hcsr04 import HCSR04 ## Da biblioteca que criamos importamos HCSR04

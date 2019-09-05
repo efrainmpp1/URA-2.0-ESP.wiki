@@ -9,7 +9,7 @@ def conectar(): # Criamos a funcao conectar que fara a conexao da placa com a re
     if not net.isconnected(): # se ele nao estiver conectado a rede  
         print('connecting to network...')
         net.active(True) #Ativa nossa estacao
-        net.connect('LAR', 'LAR@1480') #Conectamos essa estacao na rede com os parametros de SSID e Password
+        net.connect('login', 'senha') #Conectamos essa estacao na rede com os parametros de SSID e Password
         while not net.isconnected(): # Enquanto a a placa n~ao estiver conectada dica passando
             pass
     print('network config:', net.ifconfig()) # Imprimimos aqui as informacoes da conexao da nossa placa

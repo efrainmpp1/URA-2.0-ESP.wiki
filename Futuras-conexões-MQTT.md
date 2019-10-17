@@ -1,0 +1,1 @@
+ACESSAR LINK : [https://randomnerdtutorials.com/micropython-mqtt-esp32-esp8266/](https://randomnerdtutorials.com/micropython-mqtt-esp32-esp8266/)

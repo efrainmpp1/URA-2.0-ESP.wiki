@@ -23,3 +23,4 @@ conectar() # Chamamos aqui a nossa funcao para fazer essa conexao
 ```
 * Network Basics , [http://docs.micropython.org/en/v1.9.3/esp8266/esp8266/tutorial/network_basics.html](http://docs.micropython.org/en/v1.9.3/esp8266/esp8266/tutorial/network_basics.html)
 
+* Random Nerd Tutoriais , [https://randomnerdtutorials.com/micropython-esp32-esp8266-access-point-ap/](https://randomnerdtutorials.com/micropython-esp32-esp8266-access-point-ap/)

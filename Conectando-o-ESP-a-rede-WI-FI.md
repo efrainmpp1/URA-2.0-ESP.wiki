@@ -1,5 +1,6 @@
 ## Introdução
 Agora iniciaremos nosso processo de integração do ESP com as redes WI-FI.Para isso utilizaremos uma nova biblioteca do python chamada network que nos auxiliará nessa tarefa.Não precisaremos montar nenhum sistema de led nem nada por enquanto.Faremos uma simples conexão da nossa placa com a rede e alocar um espaço dessa rede para o ESP.Futuramente utilizaremos muito essas conexões a rede de internet para rodarmos nossos códigos via internet.Esse será o inicio de uma grande jornada.
+![](https://img.olhardigital.com.br/uploads/acervo_imagens/2016/01/r16x9/20160128174939_1200_675_-_wi_fi.jpg)
 
 ## Código
 ```python
